@@ -40,22 +40,22 @@
     "node": "24.x"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@electric-sql/pglite": "0.5.11",
-    "@electric-sql/pglite-pgtap": "0.0.12",
-    "@playwright/test": "1.64.1",
-    "@types/node": "26.6.5",
-    "@types/react": "19.3.0",
-    "@types/react-dom": "19.2.3",
+    "@axe-core/playwright": "4.14.1",
+    "@electric-sql/pglite": "0.6.0",
+    "@electric-sql/pglite-pgtap": "0.1.0",
+    "@playwright/test": "1.65.1",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
     "esbuild": "0.28.2",
     "eslint": "9.39.2",
-    "eslint-config-next": "16.4.3",
-    "fake-indexeddb": "6.2.5",
+    "eslint-config-next": "16.4.6",
+    "fake-indexeddb": "6.2.8",
     "fflate": "0.8.3",
     "supabase": "2.121.0",
     "typescript": "6.0.2",
-    "vitest": "5.0.5",
+    "vitest": "5.1.2",
     "workbox-build": "7.4.1",
-    "wrangler": "4.156.1"
+    "wrangler": "4.168.0"
   }
 }
